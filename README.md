@@ -96,8 +96,11 @@ Open an [issue](../../issues) and attach `files\last_build_log.txt` (the log of 
 Made by [V0v9](https://github.com/V0v9). Thanks to everyone who tests seeds and reports bugs.
 
 dekamaru - creator of OpenJade
+
 Simulatte (kaminoer) - creator of PoP Mod Manager
+
 blackdaemon (Discord / Reddit) — help and support during development
+
 POPTutorials - modding tutorials and community support
 
 
