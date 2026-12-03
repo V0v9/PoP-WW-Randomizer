@@ -94,19 +94,9 @@ Open an [issue](../../issues) and attach `files\last_build_log.txt` (the log of 
 ## Credits
 
 Made by [V0v9](https://github.com/V0v9). Thanks to everyone who tests seeds and reports bugs.
+dekamaru - creator of OpenJade
+Simulatte (kaminoer) - creator of PoP Mod Manager
+blackdaemon (Discord / Reddit) — help and support during development
+POPTutorials - modding tutorials and community support
 
-A fan project, not affiliated with or endorsed by Ubisoft. Prince of Persia is a trademark of Ubisoft Entertainment. Use at your own risk; it's a good idea to back up your saves.
 
----
-
-## Українською
-
-**Рандомайзер Prince of Persia: Warrior Within 1.0.** Кожен seed — нова гра: вороги та їхня зброя, боси на чужих аренах, мечі, здоров'я і сили принца, пастки, пісок, музика і звуки. Той самий seed з тими самими налаштуваннями — та сама гра.
-
-1. Закрий гру.
-2. Завантаж **`Randomizer 1.0 + Python.zip`** з [Releases](../../releases/latest) і розпакуй у будь-яку папку (не в папку гри і не запускай з архіву).
-3. Запусти **`Randomizer.exe`**. Windows пише "Windows захистив ваш ПК" — "Докладніше" → "Усе одно запустити".
-4. Вибери набір (**Легкий**, **Звичайний**, **Хаос**), введи seed і натисни **"Зібрати"**.
-5. Встав збірку в гру, натисни **"Грати"** і почни **нову гру**.
-
-Потрібна своя копія гри (Steam, GOG, Ubisoft) — файлів гри тут немає. Для всіх можливостей — OpenJade 1.0.0. Python встановлювати не треба. "Повернути оригінал" повертає звичайну гру. Детально — у `README_UA.txt` в архіві.
