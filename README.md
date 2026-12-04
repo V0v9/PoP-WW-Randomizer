@@ -52,6 +52,9 @@
 4. Pick a preset — **Light**, **Normal** or **Chaos** — type any seed and press **Build**. The first build takes a few minutes.
 5. Let it put the build into the game, press **Play** and start a **new game**.
 
+<img width="862" height="856" alt="image" src="https://github.com/user-attachments/assets/e2c25f41-90ee-46bd-b008-4f2d865f7d51" />
+
+
 To go back to the normal game, press **Restore the original**. Your original `prince.bf`, `openjade.exe` and `sound.big` are never changed. Full instructions are in `README_EN.txt` / `README_UA.txt` inside the archive.
 
 ## Troubleshooting
