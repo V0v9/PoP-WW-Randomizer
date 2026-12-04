@@ -47,7 +47,7 @@
 ## Quick start
 
 1. **Close the game.**
-2. Download **`Randomizer 1.0 + Python.zip`** from [Releases](../../releases/latest) and unzip it into any folder — not into the game folder, and don't run it from inside the archive.
+2. Download **`Randomizer 1.0 + Python.zip`** from [Releases](../../releases/latest) and unzip it into any folder — not into the game folder, and don't run it from inside the archive Also, move openjade_rand into the game folder.
 3. Double-click **`Randomizer.exe`**. If Windows says "Windows protected your PC", click *More info → Run anyway*.
 4. Pick a preset — **Light**, **Normal** or **Chaos** — type any seed and press **Build**. The first build takes a few minutes.
 5. Let it put the build into the game, press **Play** and start a **new game**.
